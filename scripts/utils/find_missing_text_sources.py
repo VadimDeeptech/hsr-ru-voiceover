@@ -30,6 +30,11 @@ KNOWN = {"TalkSentenceConfig.json", "VoiceAtlas.json", "TalkSentenceMultiVoice.j
 
 # mapping.csv -> voiceid без текста
 mapping_path = os.path.join(config.RUN, "mapping.csv")
+if not os.path.isfile(mapping_path):
+    print(f"!! Нет {mapping_path} — сначала собери его:")
+    print("   python pipeline.py unmapped --no-audit")
+    print("   python pipeline.py map")
+    sys.exit(1)
 no_text_vids = set()
 with open(mapping_path, encoding="utf-8-sig") as f:
     for r in csv.DictReader(f, delimiter=";"):

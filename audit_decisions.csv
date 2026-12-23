@@ -37,3 +37,6 @@ chapter5_64_ashveil_113;accept;;unmapped по порядку: Whisper слыши
 chapter5_65_youling_101;accept;;unmapped по порядку: Whisper слышит «White House» = Lighthouse, между yabuli_109 и youling_102
 vo_ambient_w5_v470_talk_sampo_102;keep;;субтитр в дампе 4.7 усечён («As part of the deal...»), полной фразы нет в TextMap; вернуться после обновления дампа
 chapter5_75_guiji_101;accept;;текст совпадает с речью, лишнее в озвучке — только смех «Ha ha ha…» (4 слова в субтитре против 11 услышанных)
+chapter6_2_opalpuppet_136;keep;;смех
+chapterzzz1_2_player_122_m;accept;;Whisper ослышался на выдуманных словах (Imagenated strangelings)
+chapterzzz1_2_player_122_f;accept;;Whisper ослышался на выдуманных словах (Imagenated strangelings)

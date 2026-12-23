@@ -2,7 +2,7 @@
 
 [![Скачать на Playground](https://img.shields.io/badge/%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-Playground-2ea44f)](https://www.playground.ru/honkai_star_rail/file/honkai_star_rail_russkaya_ozvuchka_dialogov_nejroset_hsr_ru_voiceover-1882053)
 [![Release](https://img.shields.io/github/v/release/VadimDeeptech/hsr-ru-voiceover?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F)](https://github.com/VadimDeeptech/hsr-ru-voiceover/releases)
-![Honkai: Star Rail 4.7](https://img.shields.io/badge/Honkai%3A%20Star%20Rail-4.7-blue)
+![Honkai: Star Rail 4.8](https://img.shields.io/badge/Honkai%3A%20Star%20Rail-4.8-blue)
 ![Windows](https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Windows-0078d4)
 [![License: MIT](https://img.shields.io/github/license/VadimDeeptech/hsr-ru-voiceover?label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F)](LICENSE)
 
@@ -257,6 +257,9 @@ git submodule update --remote
 # 3. Заново извлеки английские wav (шаг 5: AnimeWwise -> Extract All -> hsr-dataset\)
 
 # 4. Диагностика: появились ли новые таблицы с текстом?
+#    Сначала собери mapping.csv по новым wav (--no-audit: файлы нового патча узнаются по хэшу, Docker не нужен)
+python pipeline.py unmapped --no-audit
+python pipeline.py map
 python pipeline.py utils find-missing-text
 
 # 5. Если скрипт нашёл новые таблицы (отмечены «+»), добавь их в scripts\utils\extra_tables.csv:
